@@ -1,4 +1,5 @@
 Olá, eu sou Caio Vinicius Detoni
+
 🎓 Educador | 📊 Aspirante a Cientista de Dados | 🐍 Entusiasta de Python
 Com mais de 12 anos de experiência em Humanidades (História, Filosofia e Sociologia), estou atualmente unindo minha visão crítica da sociedade com o poder da análise de dados. Sou graduando em Ciência de Dados pela UNIVESP e atuo como professor de Desenvolvimento de Sistemas e Versionamento.
 
