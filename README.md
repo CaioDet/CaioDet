@@ -1,4 +1,4 @@
-# Olá, eu sou Caio Vinicius Detoni 👋
+# Olá, eu sou Caio Vinicius Detoni
 
 ### 🎓 Educador | 📊 Aspirante a Cientista de Dados | 🐍 Entusiasta de Python
 
