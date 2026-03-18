@@ -1,4 +1,4 @@
-# Olá, eu sou Caio Vinicius Detoni
+# Olá, eu sou Caio Vinicius Detoni 👋
 
 ### 🎓 Educador | 📊 Aspirante a Cientista de Dados | 🐍 Entusiasta de Python
 
@@ -13,32 +13,33 @@ Minha missão é transformar dados complexos em **insights acionáveis** que ger
 * **Linguagens:** Python (Pandas, NumPy, Scikit-learn), SQL.
 * **Visualização e Dashboards:** Streamlit, Matplotlib, Seaborn.
 * **DevOps & Versionamento:** Git, GitHub.
-* **Educação & Design:** Metodologias Ativas, Design Instrucional.
+* **Back-End & Educação:** Node.js, Metodologias Ativas, Design Instrucional.
 
 ---
 
 ### 📊 Projetos em Destaque (Portfólio)
 
-Aqui estão alguns dos meus principais trabalhos técnicos:
-
+#### 🧪 Ciência de Dados & Análise Social
 * **[Análise de Indicadores Sociais e Eficiência Municipal](https://github.com/CaioDet/analise-indicadores-brasil)**
-    * **Estudo preditivo** focado na projeção de indicadores para 2030, analisando a eficiência da gestão pública e impactos sociais.
+    * **Estudo preditivo** focado na projeção de indicadores para 2030, analisando a eficiência da gestão pública.
     * *Tecnologias:* Python, Pandas, Regressão Estatística.
 
 * **[Estrutura Social do Bolsa Família](https://github.com/CaioDet/analise-bolsa-familia-ciencia-de-dados)**
-    * **Análise exploratória de dados (EDA)** sobre a distribuição e o impacto do programa na estrutura social brasileira.
+    * **Análise exploratória de dados (EDA)** sobre o impacto do programa na estrutura social brasileira.
     * *Tecnologias:* Análise de Dados, Jupyter Notebooks.
 
 * **[API Escorpiões - Monitoramento de Saúde](https://github.com/CaioDet/api-escorpioes)**
-    * Projeto focado em estruturação de dados para análise de incidentes biológicos.
+    * Estruturação de dados para análise de incidentes biológicos e saúde pública.
     * *Tecnologias:* Python, Integração de APIs.
 
-* **[Aula de Versionamento e Git](https://github.com/CaioDet/Aula-Versionamento-3S2)**
-    * Material didático e prático focado no ensino de **Git e GitHub** para estudantes de tecnologia.
-    * *Foco:* Educação Técnica e Documentação.
+#### 🏫 Educação & Desenvolvimento de Sistemas
+* **[Repositório de Aulas: Back-End](https://github.com/CaioDet/aula-back-end-3S2)**
+    * Códigos, exercícios e exemplos práticos focados no ensino de **Node.js e Bancos de Dados** para a 3ª Série do Ensino Profissionalizante.
+    * *Foco:* Lógica de servidor, APIs e persistência de dados.
 
-* **[Filtro de Concursos com IA](https://github.com/CaioDet/analise-indicadores-brasil)** *(Em construção)*
-    * Uso de **Inteligência Artificial** para otimizar a busca e filtragem de editais de concursos públicos.
+* **[Aula de Versionamento e Git](https://github.com/CaioDet/Aula-Versionamento-3S2)**
+    * Material didático focado no ensino de **Git e GitHub** para estudantes de tecnologia.
+    * *Foco:* Educação Técnica e Documentação Profissional.
 
 ---
 
@@ -52,5 +53,5 @@ Aqui estão alguns dos meus principais trabalhos técnicos:
 ---
 
 ### 📫 Vamos conectar?
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/caioviniciusdetoni)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caioviniciusdetoni)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cvd.caio@gmail.com)
